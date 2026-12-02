@@ -1,0 +1,175 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.hero
+{
+    width: 100%;
+    background: linear-gradient( to top,rgba(0, 0, 0, 0.5)50%,rgba(0,0,0,0.5)50%),url(img/Nigerian\ Feast\ on\ a\ Rustic\ Table.png);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+    
+}
+.navbar
+{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.593);
+    position: fixed;
+    height: 75px;
+    margin: auto;
+    
+}
+.icon
+{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+.logo
+{
+    color: orange;
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}  
+.menu
+{
+    width: 550px;
+    float: left;
+    margin-left: 350px;
+    height: 70px;
+    
+}
+ul
+{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+ul li
+{
+    list-style: none;
+    margin-left: 2px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a
+{
+    text-decoration: none;
+    color: white;
+    font-family: arial;
+    font-weight: bold;
+    transition: 0.1s ease-in-out;
+    letter-spacing: 2px;
+}
+ul li a:hover
+{
+    color: orange;
+    text-decoration: underline;
+    text-decoration-line: underline;
+    text-decoration-color: orange;
+    text-decoration-thickness: 7px;
+}
+.sign-up
+{
+    justify-content: center;
+    align-items: center;
+    
+}
+.sign
+{
+    justify-content: center;
+    align-items: center;
+    margin-left: 380px;
+    margin-top: 14px;
+    background-color: rgba(0, 0, 0, 0.409);
+    height: 50px;
+    border: 1px solid gold;
+    border-radius: 12px;
+    color:gold;
+    font-size: 18px;
+    padding:5px 16px 10px;
+}
+.link:hover
+{
+    color: white;
+    
+}
+.link
+{
+    color: gold;
+    font-size: 18px;
+    text-decoration: none;
+}
+.search
+{
+    width: 430px;
+    height: 50px;
+    margin-top: 60px;
+    margin-left:600px;
+    background-color:rgba(0, 0, 0, 0.409);
+    justify-content: center;
+    border: none;
+    position: sticky;
+    border-radius: 15px;
+    align-items: center;
+    
+}
+.srch
+{
+    font-family: arial;
+    font-size: 1rem;
+    width: 300px;
+    height: 30px;
+    background: transparent;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+    margin-top: 5px;
+    padding: 12px;
+    color: white;
+    border: none;
+}
+.btn
+{
+    width: 40px;
+    border: none;
+    margin-left: 20px;
+    background: transparent;
+    font-size: 2rem;
+    border-radius: 50%;
+    height: 40px;
+}
+.srch:focus
+{
+    outline: none;
+}
+.btn:focus
+{
+    outline: none;
+}
+.hero
+{
+    justify-content: center;
+    display: inline-block;
+    align-items: center;
+}
+.hero-texts
+{
+    justify-content: center;
+    display: inline-block;
+    align-items: center;
+    margin-top: 300px;
+    margin-left: 600px;
+}
+.text-h2
+{
+    font-family:'playfair display';
+    color: #ff6b00;
+}
